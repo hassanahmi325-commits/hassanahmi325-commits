@@ -1,7 +1,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:38BDF8&height=240&section=header&text=Hassan%20Ahmed&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Mathematics%20Graduate%20%7C%20AI%20%26%20Data%20Science&descAlignY=58&descSize=17&animation=twinkling" width="100%" alt="Hassan Ahmed"/>
+<br/>
+
+<img src="https://github.com/hassanahmi325.png"
+     width="160"
+     height="160"
+     style="border-radius: 50%;"
+     alt="Hassan Ahmed"/>
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=50&lines=Hi+%F0%9F%91%8B+I'm+Hassan+Ahmed;Mathematics+Graduate;Data+Science+Enthusiast;AI+%26+Machine+Learning+Explorer;Building+Data-Driven+Solutions" alt="Typing SVG"/>
 
